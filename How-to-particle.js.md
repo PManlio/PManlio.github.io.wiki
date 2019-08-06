@@ -8,7 +8,7 @@ Then, inside the tag `<body>` your .html file write at its beginning this code:
 <div id="mydiv">my content</div>
 
 
-<script src="./js/particle.js"></script>
+<script src="./yourJSfolderName/particle.js"></script>
 ```
 After this, go inside your .css file and write
 ```css
