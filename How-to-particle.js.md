@@ -7,7 +7,7 @@ Then, inside the tag `<body>` your .html file write at its beginning this code:
 <canvas id="canvas"></canvas>
 <div id="mydiv">my content</div>
 
-********
+
 <script src="./js/particle.js"></script>
 ```
 After this, go inside your .css file and write
