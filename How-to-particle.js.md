@@ -46,4 +46,6 @@ or, if you don't want them to be opaque, just change to this
 this.Color = 'rgb(128,128,128)';
 ```
 
+I learned this script following (this)[https://www.howtosolutions.net/2016/09/javascript-canvas-simple-particle-system/] guide, so if you want to learn more go check the link!
+
 ...And that's it!
