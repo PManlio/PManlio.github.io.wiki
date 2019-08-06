@@ -28,4 +28,22 @@ div#mydiv{
 }
 ```
 
+Now, if you want to add more particles, open particles.js file and search 
+```javascript
+var num_particles = 200;
+```
+And set that variable to the value you want.
+
+If you want to avoid that "sparky" animation of the particle, go down into the Particle.prototype.Update function and
+```javascript
+change from
+this.Color = 'rgba(128,128,128,' + Math.random() + ')';
+
+to
+this.Color = 'rgba(128,128,128,0.4)';
+
+or, if you don't want them to be opaque, just change to this
+this.Color = 'rgb(128,128,128)';
+```
+
 ...And that's it!
